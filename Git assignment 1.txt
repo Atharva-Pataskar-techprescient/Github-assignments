@@ -1,0 +1,18 @@
+Assignent 1
+sudo apt install git
+initialize git , git init
+configure git, git config -- global #for global or else omit# user.name "Atharva Pataskar"
+               git config suer.email "mailid@mail"
+This file created
+git branch to check on which branch we are on
+git status to check all the changes
+git add . to add all file
+git add *.filetype for specific files only like .py etc
+git add C/home/file path as required for all files in the directory
+git add Git\ assignment\ 1.txt for specific file. mention file location as well if needed
+Git\ assignment\ 1.txt - write file names like This
+git commit -m "commit or specify what u did"
+
+add git remote add "url of git"
+
+git push origin branchname
